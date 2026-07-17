@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+analytics.db
+clean_customers.csv
+clean_orders.csv
